@@ -1,8 +1,8 @@
-# DNS Server Dynamic Update Record Injection exploit
+## DNS Server Dynamic Update Record Injection exploit
 
 It's an exploit for DNS server miscunfiguration that allows ANY to update the DNS server records.
 
-# Usage
+## Usage
 **Exploit**
 - Add
 
