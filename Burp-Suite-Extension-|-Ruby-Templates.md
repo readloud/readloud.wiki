@@ -1,5 +1,3 @@
-# Burp Suite Extension | Ruby Templates
-
 ![](burp-ruby.png)
 
 ## What? 
