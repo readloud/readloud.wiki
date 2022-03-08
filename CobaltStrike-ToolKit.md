@@ -1,4 +1,3 @@
-# CobaltStrike-ToolKit
 I’m sure there are better ways of doing all of this but as of right now there hasn’t been much put out so this will do :)
 
 ## Work Conducted by:
