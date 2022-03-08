@@ -1,6 +1,3 @@
-Penetration Testing/Security Cheatsheets.
-===========
-
 [Cheatsheet_AIXBuild.md](https://github.com/readloud/readloud/files/8205341/Cheatsheet_AIXBuild.md)
 
 [Cheatsheet_GPG.md](https://github.com/readloud/readloud/files/8205354/Cheatsheet_GPG.md)
