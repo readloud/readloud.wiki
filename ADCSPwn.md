@@ -1,5 +1,3 @@
-# ADCSPwn
-
 A tool to escalate privileges in an active directory network by coercing authenticate from machine accounts (Petitpotam) and relaying to the certificate service.
 
 ## Usage
