@@ -1,6 +1,6 @@
 # Blind SQL Injections with SQLMap against the DVWA
 
-![Christophe-August 11, 2020](https://cybr.com/ethical-hacking-archives/blind-sql-injections-with-sqlmap-against-the-dvwa/)
+[Christophe-August 11, 2020](https://cybr.com/ethical-hacking-archives/blind-sql-injections-with-sqlmap-against-the-dvwa/)
 
 ![DVWA database passwords cracking](https://i0.wp.com/cybr.com/wp-content/uploads/2020/07/sqlmap_passwords.jpg?resize=768%2C520&ssl=1)
 
